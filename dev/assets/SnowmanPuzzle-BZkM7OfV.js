@@ -1,0 +1,1 @@
+import{N as t,j as e,P as a,Y as m}from"./index-DZ-J-Ul6.js";const s={number:6,caseId:"snowman",title:t.snowman.title};function r(n){return e.jsx(a,{number:s.number,title:s.title,children:e.jsx(m,{...n,caseId:s.caseId})})}export{r as S,s};

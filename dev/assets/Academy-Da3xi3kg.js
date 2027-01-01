@@ -1,4 +1,4 @@
-import{a4 as T,r as m,au as N,j as n,av as S,m as h,aw as A}from"./index-BT9KyIbu.js";import{G as F}from"./GameButton-Cgexdn0T.js";import{F as O,s as B,a as E,b as P}from"./ForestPuzzle-vH9w4u_2.js";const G=`[ridge]
+import{a4 as T,r as m,au as N,j as n,av as S,m as h,aw as A}from"./index-DZ-J-Ul6.js";import{G as F}from"./GameButton-DSWLupGg.js";import{F as O,s as B,a as E,b as P}from"./ForestPuzzle-BYFfeCt5.js";const G=`[ridge]
 Lapöge: Ich glaube, hier gibt es eine geheime Matheschule. Aber wo?
 
 [ban]
